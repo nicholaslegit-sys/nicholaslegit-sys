@@ -11,9 +11,7 @@
 ## 👋 About me
 
 - 🎯 Hunting bugs on **HackerOne** and **Bugcrowd**
-- 🏙️ Repping **Detroit, Michigan**
-- 🔐 Into web app security and finding what everyone else missed
-- 🤝 Always down to collab on security projects
+- 🏙️  Loving life @ **Detroit, Michigan**
 
 <a href="https://hackerone.com/nicholasfindsbugs"><img src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white" /></a>
 
