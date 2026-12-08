@@ -21,20 +21,6 @@
 
 <img src="https://skillicons.dev/icons?i=apple,kali,linux,py,bash,js,html,docker,git,vscode" />
 
-## 📊 My GitHub
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nicholaslegit-sys&theme=radical&animation=load" width="100%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nicholaslegit-sys&theme=radical&animation=load" width="49%" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nicholaslegit-sys&theme=radical&animation=load" width="49%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nicholaslegit-sys&theme=radical&animation=load" width="49%" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nicholaslegit-sys&theme=radical&animation=load&timeZone=America/Detroit" width="49%" />
-
-<img src="https://streak-stats.demolab.com?user=nicholaslegit-sys&theme=radical&hide_border=true" />
-
-</div>
-
 ## 🐍 Snake eating my contributions
 
 <picture>
