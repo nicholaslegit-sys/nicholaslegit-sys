@@ -15,12 +15,11 @@
 - 🔐 Into web app security and finding what everyone else missed
 - 🤝 Always down to collab on security projects
 
-
-<a href="https://hackerone.com/NicholasFindsBugs"><img src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white" /></a> <a href="https://bugcrowd.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Bugcrowd-F26822?style=for-the-badge&logo=bugcrowd&logoColor=white" /></a>
+<a href="https://hackerone.com/nicholasfindsbugs"><img src="https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white" /></a>
 
 ## 🧰 What I use
 
-<img src="https://skillicons.dev/icons?i=kali,linux,py,bash,js,html,docker,git,vscode" />
+<img src="https://skillicons.dev/icons?i=apple,kali,linux,py,bash,js,html,docker,git,vscode" />
 
 ## 📊 My GitHub
 
